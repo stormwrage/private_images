@@ -55,6 +55,9 @@ jobs:
           - { source: "zabbix/zabbix-server-pgsql:alpine-8.0-latest", target: "zabbix-server-pgsql:alpine-8.0-latest" } 
           - { source: "zabbix/zabbix-web-nginx-pgsql:alpine-8.0-latest", target: "zabbix-web-nginx-pgsql:alpine-8.0-latest" }
           - { source: "zabbix/zabbix-web-service:alpine-8.0-latest", target: "zabbix-web-service:alpine-8.0-latest" }
+          - { source: "openwebui/open-webui:latest", target: "open-webui:latest" }
+          - { source: "openwebui/open-webui:latest-slim", target: "open-webui:latest-slim" }
+          - { source: "openwebui/open-webui:latest-ollama", target: "open-webui:latest-ollama" }
           
     steps:
     - name: 登录国内阿里云镜像仓库
